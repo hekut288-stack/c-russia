@@ -1,0 +1,189 @@
+#include <bits/stdc++.h>
+
+
+using namespace std;
+
+//Структуры и функции, база
+#define Структура struct
+#define вернуться return
+#define Публичное public
+#define Приватное private
+#define Нач {
+#define Кон }
+#define туда <<
+#define сюда >>
+#define умножить *
+#define минус -
+#define плюс +
+#define разделить /
+#define остаток %
+#define конец ;
+#define основа main
+#define истина true
+#define ложь false
+#define нач (
+#define кон )
+#define двоеточие :
+
+//Алгоритмы
+    //Для массивов данных
+#define поменяй swap
+#define отсортируй sort 
+#define началый begin
+#define конечный end
+#define минимальныйэлементвмассиве min_element
+#define максимальныйэлементвмассиве max_element
+#define найди find
+#define считай count
+#define длявсех for_each
+#define длина size
+#define длинна length
+    //Другое
+#define числоли isdigit
+#define буквалималенькая islower
+#define замени replace
+    //Циклы и условия
+#define повторяй for
+#define пока while
+#define если if
+#define иначе else
+#define равно ==
+#define меньшеилиравно <=
+#define большеилиравно >=
+#define больше >
+#define меньше <
+#define равное =
+#define один 1
+#define два 2
+#define три 3
+#define четрые 4
+#define пять 5
+#define шесть 6
+#define семь 7
+#define восемь 8 
+#define девять 9
+#define ноль 0
+#define первый first
+#define второй second
+#define точка .
+#define запятая ,
+#define и &&
+#define или ||
+#define неравно !=
+#define циркумфрекс ^
+
+//Библиотека СиМатематика
+#define модуль abs
+#define другоймодуль fabs
+#define корень sqrt
+#define степент pow
+#define логарифм lon
+#define синус sin
+#define косинус cos
+#define тангенс tan
+#define округлить round
+#define округлитьвверх ceil
+#define округлитьвниз floort
+#define экспонента exp
+#define бабах exit
+#define арксинус asin
+#define арккосинус acos
+#define арктангенс atan
+
+// Обработка ошибок (Ой-ой)
+#define попытайся try
+#define поймай catch
+#define выкиньошибку throw
+#define исключение exception
+
+// Выбор (Switch-case)
+#define выберииз switch
+#define кейс case
+#define поумолчанию default
+#define остановисьгадина break
+#define ещепосидимещепосидим continue
+
+// Разное
+#define константа const
+#define статичный static
+#define размертипа sizeof
+#define псевдоним using
+
+// Контейнеры (Словари и Множества)
+#define мешок set
+#define словарь map
+#define многомешок multiset
+#define запихни insert
+#define выкини erase
+#define очисти clear
+
+#define создать new
+#define уничтожить delete
+#define пусто nullptr
+
+//Типы данных и работа с ними
+    //Вектор
+#define массив vector
+#define добавление push_back
+    // Работа с вектором/массивом
+#define выкиньпоследний pop_back
+#define первыйначальный front
+#define самыйпоследний back
+#define зарезервируй reserve
+#define измениРазмер resize
+    // Строки
+using буквица = char;
+using строчка = string;
+#define получитьстроку getline;
+    //Другие типы данных
+using число = int;
+using нецелое = double;
+using двоичный = bool;
+using короткий = short;
+using длинный = long long;
+#define сдвоенные pair
+#define автоматически auto
+using пустотный = void;
+
+    // Ввод - вывод
+auto& вывод = cout;
+auto& ввод = cin;
+#define фиксированный fixed
+#define ширинаполя setw
+#define количествоцифрпослезапятой setprecision
+#define устрановитьбазу setbase
+
+    // Удобства для работы
+char наследующуюстроку = '\n';
+char пробел = ' '; 
+using дл = long long;
+using нец = double;
+
+
+//Точка в отрезках
+Структура Точка{
+    число Х = 0, тип = 0;
+    число колвоштучек = 0;
+    число изначальнаякоордината = 0;
+};
+
+//Компоратор для точек в отрезках
+двоичный компоратордляточек(Точка А, Точка Б){
+    если (А.Х != Б.Х){
+        вернуться А.Х < Б.Х;
+    }
+    иначе если (А.Х == Б.Х){
+        вернуться А.тип < Б.тип;
+    }
+}
+
+
+
+
+число основа нач кон
+Нач
+    вывод туда "Привет, мир! Введи число : " туда наследующуюстроку конец
+    число а равное пять запятая  б равное семь конец
+    ввод сюда а конец
+    вывод туда а умножить пять конец
+Кон
